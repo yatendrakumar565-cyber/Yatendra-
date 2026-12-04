@@ -43,7 +43,7 @@ from telegram.ext import (
 # ============================================================
 # CONFIG
 # ============================================================
-BOT_TOKEN = "9064314391:AAGZmATFJVIBx5etH6Jd98FKb38ugv8B26w"
+BOT_TOKEN = "9145549709:AAFA_RedyyVDzajavjuPoeU1WN2CYcTSb2s"
 ADMIN_IDS = [8912420883]
 
 logging.basicConfig(
